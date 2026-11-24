@@ -1,6 +1,8 @@
 package com.googlesignout.plugins.com_github_botmakerdev.botmaker_sdk;
 
 import com.botmaker.sdk.api.bot.SdkValue;
+import com.botmaker.sdk.api.screens.Screen;
+import com.botmaker.sdk.api.screens.Setup;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -9,6 +11,15 @@ import com.botmaker.sdk.api.bot.SdkValue;
  */
 @SdkValue(SdkValue.Id.SCREEN_MAP)
 public final class Screens {
+    public static final class Home extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Home").start();
+        }
+    }
+
+    public static final Home HOME = new Home();
+
     private Screens() {
     }
 }
