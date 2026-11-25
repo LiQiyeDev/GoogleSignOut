@@ -49,6 +49,8 @@ public final class Screens {
     public static final Home HOME = new Home();
 
     public static final class Search extends Screen {
+        public final Mark searchHint = Mark.of(Pictures.SEARCH_HINT);
+
         @Override
         public Setup setup() {
             return Setup.named("SEARCH").from(Screens.HOME.searchActionBarTwoPane);
