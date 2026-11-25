@@ -20,7 +20,7 @@ public final class Screens {
         public final Button hotspotTethering = Button.of(Elements.HOTSPOT_TETHERING).free();
         public final Button vpn = Button.of(Elements.VPN).free();
         public final Button privateDns = Button.of(Elements.PRIVATE_DNS).free();
-        public final Button searchActionBarTwoPane = Button.of(Elements.SEARCH_ACTION_BAR_TWO_PANE).never("unsure what it does");
+        public final Button searchActionBarTwoPane = Button.of(Elements.SEARCH_ACTION_BAR_TWO_PANE);
         public final Button networkInternet = Button.of(Elements.NETWORK_INTERNET).free();
         public final Button connectedDevices = Button.of(Elements.CONNECTED_DEVICES).free();
         public final Button apps = Button.of(Elements.APPS).free();
@@ -47,6 +47,15 @@ public final class Screens {
     }
 
     public static final Home HOME = new Home();
+
+    public static final class Search extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("SEARCH").from(Screens.HOME.searchActionBarTwoPane);
+        }
+    }
+
+    public static final Search SEARCH = new Search();
 
     private Screens() {
     }
