@@ -4,6 +4,7 @@ import com.botmaker.sdk.api.bot.SdkValue;
 import com.botmaker.sdk.api.screens.Screen;
 import com.botmaker.sdk.api.screens.Setup;
 import com.botmaker.sdk.api.screens.Mark;
+import com.botmaker.sdk.api.screens.Button;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -14,6 +15,30 @@ import com.botmaker.sdk.api.screens.Mark;
 public final class Screens {
     public static final class Home extends Screen {
         public final Mark mainContentScrollableContainer = Mark.of(Elements.MAIN_CONTENT_SCROLLABLE_CONTAINE);
+        public final Button internet = Button.of(Elements.INTERNET).free();
+        public final Button airplaneMode = Button.of(Elements.AIRPLANE_MODE).free();
+        public final Button hotspotTethering = Button.of(Elements.HOTSPOT_TETHERING).free();
+        public final Button vpn = Button.of(Elements.VPN).free();
+        public final Button privateDns = Button.of(Elements.PRIVATE_DNS).free();
+        public final Button searchActionBarTwoPane = Button.of(Elements.SEARCH_ACTION_BAR_TWO_PANE).free();
+        public final Button networkInternet = Button.of(Elements.NETWORK_INTERNET).free();
+        public final Button connectedDevices = Button.of(Elements.CONNECTED_DEVICES).free();
+        public final Button apps = Button.of(Elements.APPS).free();
+        public final Button notifications = Button.of(Elements.NOTIFICATIONS).free();
+        public final Button battery = Button.of(Elements.BATTERY).free();
+        public final Button storage = Button.of(Elements.STORAGE).free();
+        public final Button soundVibration = Button.of(Elements.SOUND_VIBRATION).free();
+        public final Button display = Button.of(Elements.DISPLAY).free();
+        public final Button wallpaperStyle = Button.of(Elements.WALLPAPER_STYLE).free();
+        public final Button accessibility = Button.of(Elements.ACCESSIBILITY).free();
+        public final Button security = Button.of(Elements.SECURITY).free();
+        public final Button privacy = Button.of(Elements.PRIVACY).free();
+        public final Button location = Button.of(Elements.LOCATION).free();
+        public final Button safetyEmergency = Button.of(Elements.SAFETY_EMERGENCY).free();
+        public final Button passwordsAccounts = Button.of(Elements.PASSWORDS_ACCOUNTS).free();
+        public final Button google = Button.of(Elements.GOOGLE).free();
+        public final Button system = Button.of(Elements.SYSTEM).free();
+        public final Button aboutPhone = Button.of(Elements.ABOUT_PHONE).free();
 
         @Override
         public Setup setup() {
