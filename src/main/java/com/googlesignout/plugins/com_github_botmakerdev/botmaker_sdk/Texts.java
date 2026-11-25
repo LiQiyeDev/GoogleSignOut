@@ -33,6 +33,8 @@ public final class Texts {
     public static final Words GOOGLE = Words.of("Google");
     public static final Words SYSTEM = Words.of("System");
     public static final Words ABOUT_PHONE = Words.of("About phone");
+    public static final Words NAVIGATE_UP = Words.of("Navigate up");
+    public static final Words MORE_OPTIONS = Words.of("More options");
 
     private Texts() {
     }

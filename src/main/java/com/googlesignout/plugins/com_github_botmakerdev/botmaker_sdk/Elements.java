@@ -36,6 +36,9 @@ public final class Elements {
     public static final Element GOOGLE = Element.byHolding(Texts.GOOGLE);
     public static final Element SYSTEM = Element.byHolding(Texts.SYSTEM);
     public static final Element ABOUT_PHONE = Element.byHolding(Texts.ABOUT_PHONE);
+    public static final Element NAVIGATE_UP = Element.byLabel(Texts.NAVIGATE_UP);
+    public static final Element SEARCH_SRC_TEXT = Element.byId("search_src_text");
+    public static final Element MORE_OPTIONS = Element.byLabel(Texts.MORE_OPTIONS);
 
     private Elements() {
     }

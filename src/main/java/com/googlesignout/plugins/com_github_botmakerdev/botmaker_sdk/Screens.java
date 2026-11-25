@@ -50,6 +50,9 @@ public final class Screens {
 
     public static final class Search extends Screen {
         public final Mark searchHint = Mark.of(Pictures.SEARCH_HINT);
+        public final Button navigateUp = Button.of(Elements.NAVIGATE_UP);
+        public final Button searchSrcText = Button.of(Elements.SEARCH_SRC_TEXT);
+        public final Button moreOptions = Button.of(Elements.MORE_OPTIONS);
 
         @Override
         public Setup setup() {
