@@ -1,6 +1,8 @@
 package com.googlesignout.plugins.com_github_botmakerdev.botmaker_sdk;
 
 import com.botmaker.sdk.api.bot.SdkValue;
+import com.botmaker.sdk.api.vision.ImageTemplate;
+import com.botmaker.sdk.api.geometry.Rect;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -9,6 +11,9 @@ import com.botmaker.sdk.api.bot.SdkValue;
  */
 @SdkValue(SdkValue.Id.PICTURES)
 public final class Pictures {
+    public static final ImageTemplate SEARCH_HINT = new ImageTemplate("images/search_hint.png")
+            .at(new Rect(99, 27, 200, 41));
+
     private Pictures() {
     }
 }
