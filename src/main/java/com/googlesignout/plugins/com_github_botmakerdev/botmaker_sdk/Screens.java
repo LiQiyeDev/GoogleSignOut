@@ -20,7 +20,7 @@ public final class Screens {
         public final Button hotspotTethering = Button.of(Elements.HOTSPOT_TETHERING).free();
         public final Button vpn = Button.of(Elements.VPN).free();
         public final Button privateDns = Button.of(Elements.PRIVATE_DNS).free();
-        public final Button searchActionBarTwoPane = Button.of(Elements.SEARCH_ACTION_BAR_TWO_PANE);
+        public final Button searchActionBarTwoPane = Button.of(Elements.SEARCH_ACTION_BAR_TWO_PANE).free();
         public final Button networkInternet = Button.of(Elements.NETWORK_INTERNET).free();
         public final Button connectedDevices = Button.of(Elements.CONNECTED_DEVICES).free();
         public final Button apps = Button.of(Elements.APPS).free();
