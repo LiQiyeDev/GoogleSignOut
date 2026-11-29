@@ -49,7 +49,7 @@ public final class Screens {
 
     public static final class AccountSync extends Screen {
         public final Button contacts = Button.of(Elements.SWITCH_WIDGET);
-        public final Readout contactsOn = Readout.checked(Elements.SWITCH_WIDGET);
+        public final Readout contactsOn = Readout.checked(Elements.SWITCH_WIDGET).into(Switches::contacts);
 
         @Override
         public Setup setup() {
