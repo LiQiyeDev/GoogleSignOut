@@ -48,24 +48,6 @@ public final class Screens {
 
     public static final Home HOME = new Home();
 
-    public static final class Search extends Screen {
-        public final Mark searchHint = Mark.of(Pictures.SEARCH_HINT);
-        public final Button navigateUp = Button.of(Elements.NAVIGATE_UP).free();
-        public final Button searchSrcText = Button.of(Elements.SEARCH_SRC_TEXT).free();
-        public final Button moreOptions = Button.of(Elements.MORE_OPTIONS).tried().free();
-
-        @Override
-        public Setup setup() {
-            return Setup
-                    .named("SEARCH")
-                    .notes(
-                            "moreOptions: Changes holding \"Clear history\" shown; \"Navigate up\" hidden; #search_src_text hidden; \"More options\" hidden")
-                    .from(Screens.HOME.searchActionBarTwoPane);
-        }
-    }
-
-    public static final Search SEARCH = new Search();
-
     private Screens() {
     }
 }
