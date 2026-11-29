@@ -103,7 +103,8 @@ public final class Screens {
 
     public static final class GoogleAccount extends Screen {
         public final Mark googleAccountTitle = Mark.of(Pictures.GOOGLE_ACCOUNT_TITLE);
-        public final Button googleAccountClose = Button.of(Pictures.GOOGLE_ACCOUNT_CLOSE);
+        public final Button googleAccountClose = Button.of(Pictures.GOOGLE_ACCOUNT_CLOSE)
+                .never("opens Google's web sign-in page (MinuteMaid), which Back cannot leave");
 
         @Override
         public Setup setup() {
