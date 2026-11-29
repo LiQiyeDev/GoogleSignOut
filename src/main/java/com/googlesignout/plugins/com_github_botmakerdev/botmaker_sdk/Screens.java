@@ -110,8 +110,11 @@ public final class Screens {
             return Setup
                     .named("Google Account")
                     .back(Screens.GOOGLE_ACCOUNT.googleAccountClose)
+                    .notes(
+                            "The account's own web pages (Home, Personal info, Security…); the sign-out bot needs none of them. Its header shows the user's name and address: never cut them.")
                     .takes(Duration.ofMillis(7400L))
                     .shot("screens/GOOGLE_ACCOUNT.png")
+                    .allCut()
                     .from(Screens.ACCOUNT.googleAccount);
         }
     }
