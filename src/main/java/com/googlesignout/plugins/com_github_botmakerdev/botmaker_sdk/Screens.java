@@ -102,6 +102,8 @@ public final class Screens {
     public static final MoreOptions MORE_OPTIONS = new MoreOptions();
 
     public static final class GoogleAccount extends Screen {
+        public final Mark googleAccountTitle = Mark.of(Pictures.GOOGLE_ACCOUNT_TITLE);
+
         @Override
         public Setup setup() {
             return Setup
