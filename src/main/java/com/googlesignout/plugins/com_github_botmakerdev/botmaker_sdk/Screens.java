@@ -33,6 +33,7 @@ public final class Screens {
         public final Button removeAccount = Button.of(Elements.BUTTON);
         public final Mark infoSecurityPersonalization = Mark.of(Elements.INFO_SECURITY_PERSONALIZATION);
         public final Button accountSync = Button.of(Elements.ACCOUNT_SYNC);
+        public final Button googleAccount = Button.of(Elements.GOOGLE_ACCOUNT);
 
         @Override
         public Setup setup() {
