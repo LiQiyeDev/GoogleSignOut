@@ -125,7 +125,7 @@ public final class Screens {
         public final Button removeAccount = Button.of(Elements.BUTTON1)
                 .never("removes the Google account from the device; only the bot's own goal presses it");
         public final Mark removeAccountTitle = Mark.of(Pictures.REMOVE_ACCOUNT_TITLE);
-        public final Button cancel = Button.of(Elements.BUTTON2);
+        public final Button cancel = Button.of(Elements.BUTTON2).free();
 
         @Override
         public Setup setup() {
