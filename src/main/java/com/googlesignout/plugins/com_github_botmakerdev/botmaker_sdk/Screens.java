@@ -75,6 +75,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("More options")
+                    .panelOf(Screens.ACCOUNT_SYNC)
                     .takes(Duration.ofMillis(19500L))
                     .shot("screens/MORE_OPTIONS.png")
                     .from(Screens.ACCOUNT_SYNC.moreOptions);
