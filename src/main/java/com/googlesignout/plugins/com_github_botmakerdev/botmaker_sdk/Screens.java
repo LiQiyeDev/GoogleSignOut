@@ -121,6 +121,19 @@ public final class Screens {
 
     public static final GoogleAccount GOOGLE_ACCOUNT = new GoogleAccount();
 
+    public static final class RemoveAccount extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Remove account?")
+                    .takes(Duration.ofMillis(6600L))
+                    .shot("screens/REMOVE_ACCOUNT.png")
+                    .from(Screens.ACCOUNT.removeAccount);
+        }
+    }
+
+    public static final RemoveAccount REMOVE_ACCOUNT = new RemoveAccount();
+
     private Screens() {
     }
 }
