@@ -31,7 +31,12 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Accounts").start();
+            return Setup
+                    .named("Accounts")
+                    .start()
+                    .notes(
+                            "The device's accounts list. Its Add account belongs to GoogleSignIn, and its row for an account shows the user's address.")
+                    .reached(Reached.SURVEYED);
         }
     }
 
