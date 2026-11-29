@@ -69,7 +69,7 @@ public final class Screens {
 
     public static final class MoreOptions extends Screen {
         public final Mark syncNow = Mark.of(Elements.SYNC_NOW);
-        public final Button syncNow2 = Button.of(Elements.SYNC_NOW);
+        public final Button syncNow2 = Button.of(Elements.SYNC_NOW).free();
 
         @Override
         public Setup setup() {
