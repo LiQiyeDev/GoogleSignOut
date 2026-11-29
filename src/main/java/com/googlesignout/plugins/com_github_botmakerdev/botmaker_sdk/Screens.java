@@ -144,8 +144,8 @@ public final class Screens {
                     .named("Remove account?")
                     .back(Screens.REMOVE_ACCOUNT.cancel)
                     .panelOf(Screens.ACCOUNT)
-                    .notes(
-                            "The confirm dialog of Remove account: Cancel goes back to Account. Its Remove account removes the Google account from the device, so only the sign-out goal presses it.")
+                    .notes("Confirm or cancel the removal.")
+                    .reached(Reached.SURVEYED)
                     .takes(Duration.ofMillis(6600L))
                     .shot("screens/REMOVE_ACCOUNT.png")
                     .allCut()
