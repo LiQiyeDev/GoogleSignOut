@@ -56,7 +56,8 @@ public final class Screens {
                     .named("Account")
                     .back(Screens.ACCOUNT.navigateUp)
                     .notes(
-                            "The account's page; its title is the account's kind (Google), its address the user's own. The launch with #accounts lands here directly when the device holds one account.")
+                            "Remove account opens its confirm dialog; Account sync its sync switches; Google Account the web pages.")
+                    .reached(Reached.SURVEYED)
                     .shot("screens/ACCOUNT.png")
                     .allCut()
                     .after(Screens.ACCOUNTS);
