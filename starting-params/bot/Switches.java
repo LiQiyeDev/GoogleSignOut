@@ -15,4 +15,9 @@ public class Switches {
     public boolean automaticallySyncAppData() {
         return false;
     }
+
+    @Param.Shown(changes = Param.Changes.DURING_RUN)
+    public boolean contacts() {
+        return false;
+    }
 }
