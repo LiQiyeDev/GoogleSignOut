@@ -29,6 +29,15 @@ public final class Screens {
 
     public static final Accounts ACCOUNTS = new Accounts();
 
+    public static final class Account extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Account").after(Screens.ACCOUNTS);
+        }
+    }
+
+    public static final Account ACCOUNT = new Account();
+
     private Screens() {
     }
 }
