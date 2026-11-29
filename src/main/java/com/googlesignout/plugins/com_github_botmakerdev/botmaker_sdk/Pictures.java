@@ -15,6 +15,8 @@ public final class Pictures {
             .at(new Rect(99, 27, 200, 41));
     public static final ImageTemplate GOOGLE_ACCOUNT_TITLE = new ImageTemplate("images/google_account_title.png")
             .at(new Rect(55, 17, 170, 36));
+    public static final ImageTemplate GOOGLE_ACCOUNT_CLOSE = new ImageTemplate("images/google_account_close.png")
+            .at(new Rect(12, 17, 32, 36));
 
     private Pictures() {
     }
