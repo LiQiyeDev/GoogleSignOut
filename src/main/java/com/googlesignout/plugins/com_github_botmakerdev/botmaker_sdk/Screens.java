@@ -38,7 +38,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Account").after(Screens.ACCOUNTS);
+            return Setup.named("Account").back(Screens.ACCOUNT.navigateUp).after(Screens.ACCOUNTS);
         }
     }
 
