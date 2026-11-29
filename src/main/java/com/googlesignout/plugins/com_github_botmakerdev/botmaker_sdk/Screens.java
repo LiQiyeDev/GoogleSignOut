@@ -50,7 +50,10 @@ public final class Screens {
             return Setup
                     .named("Account")
                     .back(Screens.ACCOUNT.navigateUp)
+                    .notes(
+                            "The account's page; its title is the account's kind (Google), its address the user's own. The launch with #accounts lands here directly when the device holds one account.")
                     .shot("screens/ACCOUNT.png")
+                    .allCut()
                     .after(Screens.ACCOUNTS);
         }
     }
