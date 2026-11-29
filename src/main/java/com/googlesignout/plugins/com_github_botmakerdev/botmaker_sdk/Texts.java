@@ -37,6 +37,7 @@ public final class Texts {
     public static final Words MORE_OPTIONS = Words.of("More options");
     public static final Words ACCOUNTS_FOR_OWNER = Words.of("Accounts for Owner");
     public static final Words ADD_ACCOUNT = Words.of("Add account");
+    public static final Words INFO_SECURITY_PERSONALIZATION = Words.of("Info, security & personalization");
 
     private Texts() {
     }
