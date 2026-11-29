@@ -51,6 +51,7 @@ public final class Elements {
             .shot("elements/google_account.png");
     public static final Element CONTACTS = Element.byHolding(Texts.CONTACTS).shot("elements/contacts.png");
     public static final Element SYNC_NOW = Element.byHolding(Texts.SYNC_NOW).shot("elements/sync_now.png");
+    public static final Element BUTTON2 = Element.byId("button2").shot("elements/button2.png");
 
     private Elements() {
     }

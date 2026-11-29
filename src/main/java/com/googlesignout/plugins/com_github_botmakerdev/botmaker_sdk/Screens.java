@@ -122,6 +122,8 @@ public final class Screens {
     public static final GoogleAccount GOOGLE_ACCOUNT = new GoogleAccount();
 
     public static final class RemoveAccount extends Screen {
+        public final Button cancel = Button.of(Elements.BUTTON2);
+
         @Override
         public Setup setup() {
             return Setup
