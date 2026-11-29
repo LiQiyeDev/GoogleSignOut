@@ -42,6 +42,7 @@ public final class Elements {
     public static final Element ACCOUNTS_FOR_OWNER = Element.byId("title").text(Texts.ACCOUNTS_FOR_OWNER)
             .shot("elements/accounts_for_owner.png");
     public static final Element ADD_ACCOUNT = Element.byHolding(Texts.ADD_ACCOUNT).shot("elements/add_account.png");
+    public static final Element SWITCH_WIDGET = Element.byId("switch_widget").shot("elements/switch_widget.png");
 
     private Elements() {
     }

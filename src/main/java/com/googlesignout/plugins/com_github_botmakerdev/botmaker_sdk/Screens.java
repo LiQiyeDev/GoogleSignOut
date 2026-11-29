@@ -5,6 +5,7 @@ import com.botmaker.sdk.api.screens.Screen;
 import com.botmaker.sdk.api.screens.Setup;
 import com.botmaker.sdk.api.screens.Mark;
 import com.botmaker.sdk.api.screens.Button;
+import com.botmaker.sdk.api.screens.Readout;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -16,6 +17,8 @@ public final class Screens {
     public static final class Accounts extends Screen {
         public final Mark accountsForOwner = Mark.of(Elements.ACCOUNTS_FOR_OWNER);
         public final Button addAccount = Button.of(Elements.ADD_ACCOUNT);
+        public final Button automaticallySyncAppData = Button.of(Elements.SWITCH_WIDGET);
+        public final Readout automaticallySyncAppDataOn = Readout.checked(Elements.SWITCH_WIDGET);
 
         @Override
         public Setup setup() {
