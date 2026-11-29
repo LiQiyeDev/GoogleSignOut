@@ -13,6 +13,8 @@ import com.botmaker.sdk.api.geometry.Rect;
 public final class Pictures {
     public static final ImageTemplate SEARCH_HINT = new ImageTemplate("images/search_hint.png")
             .at(new Rect(99, 27, 200, 41));
+    public static final ImageTemplate GOOGLE_ACCOUNT_TITLE = new ImageTemplate("images/google_account_title.png")
+            .at(new Rect(55, 17, 170, 36));
 
     private Pictures() {
     }
