@@ -131,6 +131,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Remove account?")
+                    .back(Screens.REMOVE_ACCOUNT.cancel)
                     .panelOf(Screens.ACCOUNT)
                     .takes(Duration.ofMillis(6600L))
                     .shot("screens/REMOVE_ACCOUNT.png")
