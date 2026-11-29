@@ -124,6 +124,7 @@ public final class Screens {
     public static final class RemoveAccount extends Screen {
         public final Button cancel = Button.of(Elements.BUTTON2);
         public final Button removeAccount = Button.of(Elements.BUTTON1);
+        public final Mark removeAccountTitle = Mark.of(Pictures.REMOVE_ACCOUNT_TITLE);
 
         @Override
         public Setup setup() {
