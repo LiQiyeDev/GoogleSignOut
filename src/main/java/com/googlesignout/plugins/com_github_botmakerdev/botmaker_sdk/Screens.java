@@ -101,6 +101,19 @@ public final class Screens {
 
     public static final MoreOptions MORE_OPTIONS = new MoreOptions();
 
+    public static final class GoogleAccount extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Google Account")
+                    .takes(Duration.ofMillis(7400L))
+                    .shot("screens/GOOGLE_ACCOUNT.png")
+                    .from(Screens.ACCOUNT.googleAccount);
+        }
+    }
+
+    public static final GoogleAccount GOOGLE_ACCOUNT = new GoogleAccount();
+
     private Screens() {
     }
 }
