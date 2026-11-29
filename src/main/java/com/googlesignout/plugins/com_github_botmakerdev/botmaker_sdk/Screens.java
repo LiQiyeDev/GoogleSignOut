@@ -13,6 +13,15 @@ import com.botmaker.sdk.api.screens.Button;
  */
 @SdkValue(SdkValue.Id.SCREEN_MAP)
 public final class Screens {
+    public static final class Accounts extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Accounts").start();
+        }
+    }
+
+    public static final Accounts ACCOUNTS = new Accounts();
+
     private Screens() {
     }
 }
