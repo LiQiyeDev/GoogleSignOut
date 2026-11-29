@@ -46,7 +46,11 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Account").back(Screens.ACCOUNT.navigateUp).after(Screens.ACCOUNTS);
+            return Setup
+                    .named("Account")
+                    .back(Screens.ACCOUNT.navigateUp)
+                    .shot("screens/ACCOUNT.png")
+                    .after(Screens.ACCOUNTS);
         }
     }
 
