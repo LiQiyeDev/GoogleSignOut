@@ -58,6 +58,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Account sync")
+                    .back(Screens.ACCOUNT_SYNC.navigateUp)
                     .takes(Duration.ofMillis(17600L))
                     .shot("screens/ACCOUNT_SYNC.png")
                     .from(Screens.ACCOUNT.accountSync);
