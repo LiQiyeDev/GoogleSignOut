@@ -39,6 +39,8 @@ public final class Elements {
     public static final Element NAVIGATE_UP = Element.byLabel(Texts.NAVIGATE_UP);
     public static final Element SEARCH_SRC_TEXT = Element.byId("search_src_text");
     public static final Element MORE_OPTIONS = Element.byLabel(Texts.MORE_OPTIONS);
+    public static final Element ACCOUNTS_FOR_OWNER = Element.byId("title").text(Texts.ACCOUNTS_FOR_OWNER)
+            .shot("elements/accounts_for_owner.png");
 
     private Elements() {
     }

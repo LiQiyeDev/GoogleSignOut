@@ -14,6 +14,8 @@ import com.botmaker.sdk.api.screens.Button;
 @SdkValue(SdkValue.Id.SCREEN_MAP)
 public final class Screens {
     public static final class Accounts extends Screen {
+        public final Mark accountsForOwner = Mark.of(Elements.ACCOUNTS_FOR_OWNER);
+
         @Override
         public Setup setup() {
             return Setup.named("Accounts").start();
