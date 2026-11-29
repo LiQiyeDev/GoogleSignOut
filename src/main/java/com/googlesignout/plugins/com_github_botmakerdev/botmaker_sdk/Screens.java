@@ -103,14 +103,12 @@ public final class Screens {
 
     public static final class GoogleAccount extends Screen {
         public final Mark googleAccountTitle = Mark.of(Pictures.GOOGLE_ACCOUNT_TITLE);
-        public final Button googleAccountClose = Button.of(Pictures.GOOGLE_ACCOUNT_CLOSE)
-                .never("opens Google's web sign-in page (MinuteMaid), which Back cannot leave");
+        public final Button googleAccountClose = Button.of(Pictures.GOOGLE_ACCOUNT_CLOSE);
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Google Account")
-                    .back(Screens.GOOGLE_ACCOUNT.googleAccountClose)
                     .notes(
                             "The account's own web pages (Home, Personal info, Security…); the sign-out bot needs none of them. Its header shows the user's name and address: never cut them.")
                     .takes(Duration.ofMillis(7400L))
