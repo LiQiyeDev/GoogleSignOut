@@ -30,6 +30,8 @@ public final class Screens {
     public static final Accounts ACCOUNTS = new Accounts();
 
     public static final class Account extends Screen {
+        public final Button removeAccount = Button.of(Elements.BUTTON);
+
         @Override
         public Setup setup() {
             return Setup.named("Account").after(Screens.ACCOUNTS);
