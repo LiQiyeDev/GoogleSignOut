@@ -46,6 +46,7 @@ public final class Elements {
     public static final Element BUTTON = Element.byId("button").shot("elements/button.png");
     public static final Element INFO_SECURITY_PERSONALIZATION = Element.byId("summary")
             .text(Texts.INFO_SECURITY_PERSONALIZATION).shot("elements/info_security_personalization.png");
+    public static final Element ACCOUNT_SYNC = Element.byHolding(Texts.ACCOUNT_SYNC).shot("elements/account_sync.png");
 
     private Elements() {
     }

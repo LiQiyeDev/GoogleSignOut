@@ -32,6 +32,7 @@ public final class Screens {
     public static final class Account extends Screen {
         public final Button removeAccount = Button.of(Elements.BUTTON);
         public final Mark infoSecurityPersonalization = Mark.of(Elements.INFO_SECURITY_PERSONALIZATION);
+        public final Button accountSync = Button.of(Elements.ACCOUNT_SYNC);
 
         @Override
         public Setup setup() {
