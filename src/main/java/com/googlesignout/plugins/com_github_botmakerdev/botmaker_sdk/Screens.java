@@ -34,6 +34,7 @@ public final class Screens {
         public final Mark infoSecurityPersonalization = Mark.of(Elements.INFO_SECURITY_PERSONALIZATION);
         public final Button accountSync = Button.of(Elements.ACCOUNT_SYNC);
         public final Button googleAccount = Button.of(Elements.GOOGLE_ACCOUNT);
+        public final Button navigateUp = Button.of(Elements.NAVIGATE_UP);
 
         @Override
         public Setup setup() {
