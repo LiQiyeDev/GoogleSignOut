@@ -66,8 +66,10 @@ public final class Screens {
             return Setup
                     .named("Account sync")
                     .back(Screens.ACCOUNT_SYNC.navigateUp)
+                    .notes("One switch per synced item (Contacts on Waydroid); never flipped.")
                     .takes(Duration.ofMillis(17600L))
                     .shot("screens/ACCOUNT_SYNC.png")
+                    .allCut()
                     .from(Screens.ACCOUNT.accountSync);
         }
     }
