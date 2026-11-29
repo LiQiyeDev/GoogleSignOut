@@ -67,6 +67,19 @@ public final class Screens {
 
     public static final AccountSync ACCOUNT_SYNC = new AccountSync();
 
+    public static final class MoreOptions extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("More options")
+                    .takes(Duration.ofMillis(19500L))
+                    .shot("screens/MORE_OPTIONS.png")
+                    .from(Screens.ACCOUNT_SYNC.moreOptions);
+        }
+    }
+
+    public static final MoreOptions MORE_OPTIONS = new MoreOptions();
+
     private Screens() {
     }
 }
