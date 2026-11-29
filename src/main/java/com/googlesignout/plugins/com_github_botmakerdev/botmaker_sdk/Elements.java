@@ -41,6 +41,7 @@ public final class Elements {
     public static final Element MORE_OPTIONS = Element.byLabel(Texts.MORE_OPTIONS);
     public static final Element ACCOUNTS_FOR_OWNER = Element.byId("title").text(Texts.ACCOUNTS_FOR_OWNER)
             .shot("elements/accounts_for_owner.png");
+    public static final Element ADD_ACCOUNT = Element.byHolding(Texts.ADD_ACCOUNT).shot("elements/add_account.png");
 
     private Elements() {
     }

@@ -15,6 +15,7 @@ import com.botmaker.sdk.api.screens.Button;
 public final class Screens {
     public static final class Accounts extends Screen {
         public final Mark accountsForOwner = Mark.of(Elements.ACCOUNTS_FOR_OWNER);
+        public final Button addAccount = Button.of(Elements.ADD_ACCOUNT);
 
         @Override
         public Setup setup() {

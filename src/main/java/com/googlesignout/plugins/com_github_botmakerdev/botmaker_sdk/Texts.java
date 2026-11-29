@@ -36,6 +36,7 @@ public final class Texts {
     public static final Words NAVIGATE_UP = Words.of("Navigate up");
     public static final Words MORE_OPTIONS = Words.of("More options");
     public static final Words ACCOUNTS_FOR_OWNER = Words.of("Accounts for Owner");
+    public static final Words ADD_ACCOUNT = Words.of("Add account");
 
     private Texts() {
     }
