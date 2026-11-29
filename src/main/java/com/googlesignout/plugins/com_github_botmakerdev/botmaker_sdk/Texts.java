@@ -40,6 +40,7 @@ public final class Texts {
     public static final Words INFO_SECURITY_PERSONALIZATION = Words.of("Info, security & personalization");
     public static final Words ACCOUNT_SYNC = Words.of("Account sync");
     public static final Words GOOGLE_ACCOUNT = Words.of("Google Account");
+    public static final Words CONTACTS = Words.of("Contacts");
 
     private Texts() {
     }

@@ -52,6 +52,7 @@ public final class Screens {
         public final Readout contactsOn = Readout.checked(Elements.SWITCH_WIDGET).into(Switches::contacts);
         public final Button moreOptions = Button.of(Elements.MORE_OPTIONS);
         public final Button navigateUp = Button.of(Elements.NAVIGATE_UP);
+        public final Mark contacts2 = Mark.of(Elements.CONTACTS);
 
         @Override
         public Setup setup() {

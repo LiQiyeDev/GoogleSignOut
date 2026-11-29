@@ -49,6 +49,7 @@ public final class Elements {
     public static final Element ACCOUNT_SYNC = Element.byHolding(Texts.ACCOUNT_SYNC).shot("elements/account_sync.png");
     public static final Element GOOGLE_ACCOUNT = Element.byHolding(Texts.GOOGLE_ACCOUNT)
             .shot("elements/google_account.png");
+    public static final Element CONTACTS = Element.byHolding(Texts.CONTACTS).shot("elements/contacts.png");
 
     private Elements() {
     }
