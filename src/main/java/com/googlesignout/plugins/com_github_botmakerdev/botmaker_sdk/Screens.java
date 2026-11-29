@@ -68,6 +68,8 @@ public final class Screens {
     public static final AccountSync ACCOUNT_SYNC = new AccountSync();
 
     public static final class MoreOptions extends Screen {
+        public final Mark syncNow = Mark.of(Elements.SYNC_NOW);
+
         @Override
         public Setup setup() {
             return Setup

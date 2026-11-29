@@ -41,6 +41,7 @@ public final class Texts {
     public static final Words ACCOUNT_SYNC = Words.of("Account sync");
     public static final Words GOOGLE_ACCOUNT = Words.of("Google Account");
     public static final Words CONTACTS = Words.of("Contacts");
+    public static final Words SYNC_NOW = Words.of("Sync now");
 
     private Texts() {
     }
