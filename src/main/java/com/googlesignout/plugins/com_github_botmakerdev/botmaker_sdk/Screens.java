@@ -8,6 +8,7 @@ import com.botmaker.sdk.api.screens.Button;
 import com.botmaker.sdk.api.screens.Readout;
 import com.googlesignout.params.bot.Switches;
 import java.time.Duration;
+import com.botmaker.sdk.api.screens.Reached;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -18,8 +19,12 @@ import java.time.Duration;
 public final class Screens {
     public static final class Accounts extends Screen {
         public final Mark accountsForOwner = Mark.of(Elements.ACCOUNTS_FOR_OWNER);
-        public final Button addAccount = Button.of(Elements.ADD_ACCOUNT).never("adds a Google account, GoogleSignIn's work");
-        public final Button automaticallySyncAppData = Button.of(Elements.SWITCH_WIDGET).never("a switch that changes a setting");
+        public final Button addAccount = Button
+                .of(Elements.ADD_ACCOUNT)
+                .never("adds a Google account, GoogleSignIn's work");
+        public final Button automaticallySyncAppData = Button
+                .of(Elements.SWITCH_WIDGET)
+                .never("a switch that changes a setting");
         public final Readout automaticallySyncAppDataOn = Readout
                 .checked(Elements.SWITCH_WIDGET)
                 .into(Switches::automaticallySyncAppData);
@@ -48,7 +53,9 @@ public final class Screens {
     public static final Account ACCOUNT = new Account();
 
     public static final class AccountSync extends Screen {
-        public final Button contacts = Button.of(Elements.SWITCH_WIDGET).never("a switch that changes what the account syncs");
+        public final Button contacts = Button
+                .of(Elements.SWITCH_WIDGET)
+                .never("a switch that changes what the account syncs");
         public final Readout contactsOn = Readout.checked(Elements.SWITCH_WIDGET).into(Switches::contacts);
         public final Button moreOptions = Button.of(Elements.MORE_OPTIONS).free();
         public final Button navigateUp = Button.of(Elements.NAVIGATE_UP).free();
@@ -77,8 +84,11 @@ public final class Screens {
                     .named("More options")
                     .back(Screens.MORE_OPTIONS.syncNow2)
                     .panelOf(Screens.ACCOUNT_SYNC)
+                    .notes("Account sync's overflow menu: Sync now only; it closes the menu and syncs.")
+                    .reached(Reached.SURVEYED)
                     .takes(Duration.ofMillis(19500L))
                     .shot("screens/MORE_OPTIONS.png")
+                    .allCut()
                     .from(Screens.ACCOUNT_SYNC.moreOptions);
         }
     }
