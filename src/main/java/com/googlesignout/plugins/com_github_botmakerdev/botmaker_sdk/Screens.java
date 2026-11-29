@@ -18,8 +18,8 @@ import java.time.Duration;
 public final class Screens {
     public static final class Accounts extends Screen {
         public final Mark accountsForOwner = Mark.of(Elements.ACCOUNTS_FOR_OWNER);
-        public final Button addAccount = Button.of(Elements.ADD_ACCOUNT);
-        public final Button automaticallySyncAppData = Button.of(Elements.SWITCH_WIDGET);
+        public final Button addAccount = Button.of(Elements.ADD_ACCOUNT).never("adds a Google account, GoogleSignIn's work");
+        public final Button automaticallySyncAppData = Button.of(Elements.SWITCH_WIDGET).never("a switch that changes a setting");
         public final Readout automaticallySyncAppDataOn = Readout
                 .checked(Elements.SWITCH_WIDGET)
                 .into(Switches::automaticallySyncAppData);
@@ -33,11 +33,11 @@ public final class Screens {
     public static final Accounts ACCOUNTS = new Accounts();
 
     public static final class Account extends Screen {
-        public final Button removeAccount = Button.of(Elements.BUTTON);
+        public final Button removeAccount = Button.of(Elements.BUTTON).free();
         public final Mark infoSecurityPersonalization = Mark.of(Elements.INFO_SECURITY_PERSONALIZATION);
-        public final Button accountSync = Button.of(Elements.ACCOUNT_SYNC);
-        public final Button googleAccount = Button.of(Elements.GOOGLE_ACCOUNT);
-        public final Button navigateUp = Button.of(Elements.NAVIGATE_UP);
+        public final Button accountSync = Button.of(Elements.ACCOUNT_SYNC).free();
+        public final Button googleAccount = Button.of(Elements.GOOGLE_ACCOUNT).free();
+        public final Button navigateUp = Button.of(Elements.NAVIGATE_UP).free();
 
         @Override
         public Setup setup() {
@@ -48,10 +48,10 @@ public final class Screens {
     public static final Account ACCOUNT = new Account();
 
     public static final class AccountSync extends Screen {
-        public final Button contacts = Button.of(Elements.SWITCH_WIDGET);
+        public final Button contacts = Button.of(Elements.SWITCH_WIDGET).never("a switch that changes what the account syncs");
         public final Readout contactsOn = Readout.checked(Elements.SWITCH_WIDGET).into(Switches::contacts);
-        public final Button moreOptions = Button.of(Elements.MORE_OPTIONS);
-        public final Button navigateUp = Button.of(Elements.NAVIGATE_UP);
+        public final Button moreOptions = Button.of(Elements.MORE_OPTIONS).free();
+        public final Button navigateUp = Button.of(Elements.NAVIGATE_UP).free();
         public final Mark contacts2 = Mark.of(Elements.CONTACTS);
 
         @Override
