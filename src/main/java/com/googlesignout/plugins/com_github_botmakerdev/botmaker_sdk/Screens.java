@@ -7,6 +7,7 @@ import com.botmaker.sdk.api.screens.Mark;
 import com.botmaker.sdk.api.screens.Button;
 import com.botmaker.sdk.api.screens.Readout;
 import com.googlesignout.params.bot.Switches;
+import java.time.Duration;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -19,7 +20,9 @@ public final class Screens {
         public final Mark accountsForOwner = Mark.of(Elements.ACCOUNTS_FOR_OWNER);
         public final Button addAccount = Button.of(Elements.ADD_ACCOUNT);
         public final Button automaticallySyncAppData = Button.of(Elements.SWITCH_WIDGET);
-        public final Readout automaticallySyncAppDataOn = Readout.checked(Elements.SWITCH_WIDGET).into(Switches::automaticallySyncAppData);
+        public final Readout automaticallySyncAppDataOn = Readout
+                .checked(Elements.SWITCH_WIDGET)
+                .into(Switches::automaticallySyncAppData);
 
         @Override
         public Setup setup() {
@@ -43,6 +46,19 @@ public final class Screens {
     }
 
     public static final Account ACCOUNT = new Account();
+
+    public static final class AccountSync extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Account sync")
+                    .takes(Duration.ofMillis(17600L))
+                    .shot("screens/ACCOUNT_SYNC.png")
+                    .from(Screens.ACCOUNT.accountSync);
+        }
+    }
+
+    public static final AccountSync ACCOUNT_SYNC = new AccountSync();
 
     private Screens() {
     }
