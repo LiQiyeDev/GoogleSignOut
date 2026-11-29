@@ -103,11 +103,13 @@ public final class Screens {
 
     public static final class GoogleAccount extends Screen {
         public final Mark googleAccountTitle = Mark.of(Pictures.GOOGLE_ACCOUNT_TITLE);
+        public final Button googleAccountClose = Button.of(Pictures.GOOGLE_ACCOUNT_CLOSE);
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Google Account")
+                    .back(Screens.GOOGLE_ACCOUNT.googleAccountClose)
                     .takes(Duration.ofMillis(7400L))
                     .shot("screens/GOOGLE_ACCOUNT.png")
                     .from(Screens.ACCOUNT.googleAccount);
