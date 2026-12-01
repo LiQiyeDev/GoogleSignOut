@@ -28,15 +28,21 @@ public final class Screens {
         public final Readout automaticallySyncAppDataOn = Readout
                 .checked(Elements.SWITCH_WIDGET)
                 .into(Switches::automaticallySyncAppData);
+        public final Mark passwordsAccountsTitle = Mark.of(Pictures.PASSWORDS_ACCOUNTS_TITLE);
+        public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW);
+        public final Button accountRowIcon = Button.of(Pictures.ACCOUNT_ROW_ICON).free();
+        public final Button addAccountPlus = Button.of(Pictures.ADD_ACCOUNT_PLUS).never("adds a Google account, GoogleSignIn's work");
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Accounts")
-                    .start()
+                    .back(Screens.ACCOUNTS.navigateUpArrow)
                     .notes(
                             "The device's accounts list. Its Add account belongs to GoogleSignIn, and its row for an account shows the user's address.")
-                    .reached(Reached.SURVEYED);
+                    .reached(Reached.SURVEYED)
+                    .shot("screens/ACCOUNTS.png")
+                    .start();
         }
     }
 

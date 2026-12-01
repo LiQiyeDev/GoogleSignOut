@@ -19,6 +19,14 @@ public final class Pictures {
             .at(new Rect(12, 17, 32, 36));
     public static final ImageTemplate REMOVE_ACCOUNT_TITLE = new ImageTemplate("images/remove_account_title.png")
             .at(new Rect(450, 848, 250, 44));
+    public static final ImageTemplate PASSWORDS_ACCOUNTS_TITLE = new ImageTemplate(
+            "images/passwords_accounts_title.png").at(new Rect(60, 290, 560, 230));
+    public static final ImageTemplate NAVIGATE_UP_ARROW = new ImageTemplate("images/navigate_up_arrow.png")
+            .at(new Rect(50, 50, 50, 50));
+    public static final ImageTemplate ACCOUNT_ROW_ICON = new ImageTemplate("images/account_row_icon.png")
+            .at(new Rect(64, 1412, 80, 80));
+    public static final ImageTemplate ADD_ACCOUNT_PLUS = new ImageTemplate("images/add_account_plus.png")
+            .at(new Rect(70, 1812, 50, 50));
 
     private Pictures() {
     }
