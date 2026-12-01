@@ -13,6 +13,8 @@ import java.util.List;
 import com.botmaker.sdk.api.screens.Way;
 import com.botmaker.sdk.api.screens.Pick;
 import com.botmaker.sdk.api.screens.Order;
+import com.botmaker.sdk.api.screens.Hotkey;
+import com.botmaker.sdk.api.input.Key;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -115,6 +117,7 @@ public final class Screens {
         public final Mark syncNow = Mark.of(Elements.SYNC_NOW);
         public final Button syncNow2 = Button.of(Elements.SYNC_NOW).free();
         public final Mark syncNow3 = Mark.of(Pictures.SYNC_NOW);
+        public final Hotkey keyEsc = Hotkey.of(Key.ESCAPE).leaving();
 
         @Override
         public Setup setup() {
