@@ -162,14 +162,13 @@ public final class Screens {
             return Setup
                     .named("Remove account?")
                     .allCut()
-                    .alsoFrom(List.of(Way.of(Screens.ACCOUNT.removeAccountButton)))
                     .back(Screens.REMOVE_ACCOUNT.removeCancel)
                     .notes("Confirm or cancel the removal.")
                     .panelOf(Screens.ACCOUNT)
                     .reached(Reached.SURVEYED)
                     .shot("screens/REMOVE_ACCOUNT.png")
                     .takes(Duration.ofMillis(6600L))
-                    .from(Screens.ACCOUNT.removeAccount);
+                    .from(Screens.ACCOUNT.removeAccountButton);
         }
     }
 
