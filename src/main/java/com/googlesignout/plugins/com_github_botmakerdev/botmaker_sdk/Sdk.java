@@ -47,7 +47,7 @@ public final class Sdk {
 
     @SdkValue(SdkValue.Id.DENSITY)
     public static Integer density() {
-        return 0;
+        return 420;
     }
 
     private Sdk() {
