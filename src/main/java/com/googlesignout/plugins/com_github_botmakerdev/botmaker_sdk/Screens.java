@@ -85,7 +85,6 @@ public final class Screens {
 
     public static final class AccountSync extends Screen {
         public final Readout contactsOn = Readout.checked(Elements.SWITCH_WIDGET).into(Switches::contacts);
-        public final Mark contacts2 = Mark.of(Elements.CONTACTS);
         public final Mark accountSyncTitle = Mark.of(Pictures.ACCOUNT_SYNC_TITLE);
         public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW).free();
         public final Button moreOptionsDots = Button.of(Pictures.MORE_OPTIONS_DOTS).free();
