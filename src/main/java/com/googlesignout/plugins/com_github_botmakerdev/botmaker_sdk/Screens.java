@@ -84,9 +84,6 @@ public final class Screens {
     public static final Account ACCOUNT = new Account();
 
     public static final class AccountSync extends Screen {
-        public final Button contacts = Button
-                .of(Elements.SWITCH_WIDGET)
-                .never("a switch that changes what the account syncs");
         public final Readout contactsOn = Readout.checked(Elements.SWITCH_WIDGET).into(Switches::contacts);
         public final Mark contacts2 = Mark.of(Elements.CONTACTS);
         public final Mark accountSyncTitle = Mark.of(Pictures.ACCOUNT_SYNC_TITLE);
