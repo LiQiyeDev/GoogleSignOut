@@ -94,13 +94,12 @@ public final class Screens {
             return Setup
                     .named("Account sync")
                     .allCut()
-                    .alsoFrom(List.of(Way.of(Screens.ACCOUNT.accountSyncRow)))
                     .back(Screens.ACCOUNT_SYNC.navigateUpArrow)
                     .notes("Sync switches and the overflow menu only.")
                     .reached(Reached.SURVEYED)
                     .shot("screens/ACCOUNT_SYNC.png")
                     .takes(Duration.ofMillis(17600L))
-                    .from(Screens.ACCOUNT.accountSync);
+                    .from(Screens.ACCOUNT.accountSyncRow);
         }
     }
 
