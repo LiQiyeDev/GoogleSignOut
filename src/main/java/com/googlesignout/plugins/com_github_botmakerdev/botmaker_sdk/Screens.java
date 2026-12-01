@@ -109,7 +109,6 @@ public final class Screens {
     public static final AccountSync ACCOUNT_SYNC = new AccountSync();
 
     public static final class MoreOptions extends Screen {
-        public final Mark syncNow = Mark.of(Elements.SYNC_NOW);
         public final Mark syncNow3 = Mark.of(Pictures.SYNC_NOW);
         public final Hotkey keyEsc = Hotkey.of(Key.ESCAPE);
 
