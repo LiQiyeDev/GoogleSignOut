@@ -59,6 +59,12 @@ public final class Screens {
                 .of(Elements.GOOGLE_ACCOUNT)
                 .never("opens the account's web pages, whose close leads to a sign-in page Back cannot leave");
         public final Button navigateUp = Button.of(Elements.NAVIGATE_UP).free();
+        public final Mark googleTitle = Mark.of(Pictures.GOOGLE_TITLE);
+        public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW);
+        public final Button removeAccountButton = Button.of(Pictures.REMOVE_ACCOUNT_BUTTON).free();
+        public final Button accountSyncRow = Button.of(Pictures.ACCOUNT_SYNC_ROW).free();
+        public final Button googleAccountRow = Button.of(Pictures.GOOGLE_ACCOUNT_ROW)
+                .never("opens the account's web pages, whose close leads to a sign-in page Back cannot leave");
 
         @Override
         public Setup setup() {
@@ -66,7 +72,7 @@ public final class Screens {
                     .named("Account")
                     .allCut()
                     .alsoFrom(List.of(Way.of(Screens.ACCOUNTS.accountRowIcon).pick(Pick.nth(1, Order.NORTH))))
-                    .back(Screens.ACCOUNT.navigateUp)
+                    .back(Screens.ACCOUNT.navigateUpArrow)
                     .notes("Remove account opens its confirm dialog; Account sync its sync switches; Google Account the web pages.")
                     .reached(Reached.SURVEYED)
                     .shot("screens/ACCOUNT.png")
