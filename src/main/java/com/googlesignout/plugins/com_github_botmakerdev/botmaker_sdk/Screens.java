@@ -19,9 +19,6 @@ import com.botmaker.sdk.api.screens.Reached;
 public final class Screens {
     public static final class Accounts extends Screen {
         public final Mark accountsForOwner = Mark.of(Elements.ACCOUNTS_FOR_OWNER);
-        public final Button addAccount = Button
-                .of(Elements.ADD_ACCOUNT)
-                .never("adds a Google account, GoogleSignIn's work");
         public final Button automaticallySyncAppData = Button
                 .of(Elements.SWITCH_WIDGET)
                 .never("a switch that changes a setting");
