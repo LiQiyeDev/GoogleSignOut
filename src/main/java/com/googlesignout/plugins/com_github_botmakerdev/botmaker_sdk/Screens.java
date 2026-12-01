@@ -9,6 +9,10 @@ import com.botmaker.sdk.api.screens.Readout;
 import com.googlesignout.params.bot.Switches;
 import java.time.Duration;
 import com.botmaker.sdk.api.screens.Reached;
+import java.util.List;
+import com.botmaker.sdk.api.screens.Way;
+import com.botmaker.sdk.api.screens.Pick;
+import com.botmaker.sdk.api.screens.Order;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -28,7 +32,9 @@ public final class Screens {
         public final Mark passwordsAccountsTitle = Mark.of(Pictures.PASSWORDS_ACCOUNTS_TITLE);
         public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW);
         public final Button accountRowIcon = Button.of(Pictures.ACCOUNT_ROW_ICON).free().repeated();
-        public final Button addAccountPlus = Button.of(Pictures.ADD_ACCOUNT_PLUS).never("adds a Google account, GoogleSignIn's work");
+        public final Button addAccountPlus = Button
+                .of(Pictures.ADD_ACCOUNT_PLUS)
+                .never("adds a Google account, GoogleSignIn's work");
 
         @Override
         public Setup setup() {
@@ -49,7 +55,8 @@ public final class Screens {
         public final Button removeAccount = Button.of(Elements.BUTTON).free();
         public final Mark infoSecurityPersonalization = Mark.of(Elements.INFO_SECURITY_PERSONALIZATION);
         public final Button accountSync = Button.of(Elements.ACCOUNT_SYNC).free();
-        public final Button googleAccount = Button.of(Elements.GOOGLE_ACCOUNT)
+        public final Button googleAccount = Button
+                .of(Elements.GOOGLE_ACCOUNT)
                 .never("opens the account's web pages, whose close leads to a sign-in page Back cannot leave");
         public final Button navigateUp = Button.of(Elements.NAVIGATE_UP).free();
 
@@ -57,12 +64,13 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Account")
+                    .allCut()
+                    .alsoFrom(List.of(Way.of(Screens.ACCOUNTS.accountRowIcon).pick(Pick.nth(1, Order.NORTH))))
                     .back(Screens.ACCOUNT.navigateUp)
-                    .notes(
-                            "Remove account opens its confirm dialog; Account sync its sync switches; Google Account the web pages.")
+                    .notes("Remove account opens its confirm dialog; Account sync its sync switches; Google Account the web pages.")
                     .reached(Reached.SURVEYED)
                     .shot("screens/ACCOUNT.png")
-                    .allCut()
+                    .takes(Duration.ofMillis(2100L))
                     .after(Screens.ACCOUNTS);
         }
     }
