@@ -25,9 +25,6 @@ import com.botmaker.sdk.api.input.Key;
 public final class Screens {
     public static final class Accounts extends Screen {
         public final Mark accountsForOwner = Mark.of(Elements.ACCOUNTS_FOR_OWNER);
-        public final Readout automaticallySyncAppDataOn = Readout
-                .checked(Elements.SWITCH_WIDGET)
-                .into(Switches::automaticallySyncAppData);
         public final Mark passwordsAccountsTitle = Mark.of(Pictures.PASSWORDS_ACCOUNTS_TITLE);
         public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW);
         public final Button accountRowIcon = Button.of(Pictures.ACCOUNT_ROW_ICON).free().repeated();
