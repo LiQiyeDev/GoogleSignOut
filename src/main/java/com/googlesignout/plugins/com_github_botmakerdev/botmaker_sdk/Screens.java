@@ -123,14 +123,13 @@ public final class Screens {
             return Setup
                     .named("More options")
                     .allCut()
-                    .alsoFrom(List.of(Way.of(Screens.ACCOUNT_SYNC.moreOptionsDots)))
                     .back(Screens.MORE_OPTIONS.keyEsc)
                     .notes("Account sync's overflow menu: Sync now only; it closes the menu and syncs.")
                     .panelOf(Screens.ACCOUNT_SYNC)
                     .reached(Reached.SURVEYED)
                     .shot("screens/MORE_OPTIONS.png")
                     .takes(Duration.ofMillis(19500L))
-                    .from(Screens.ACCOUNT_SYNC.moreOptions);
+                    .from(Screens.ACCOUNT_SYNC.moreOptionsDots);
         }
     }
 
