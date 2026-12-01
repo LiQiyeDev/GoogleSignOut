@@ -88,7 +88,6 @@ public final class Screens {
                 .of(Elements.SWITCH_WIDGET)
                 .never("a switch that changes what the account syncs");
         public final Readout contactsOn = Readout.checked(Elements.SWITCH_WIDGET).into(Switches::contacts);
-        public final Button moreOptions = Button.of(Elements.MORE_OPTIONS).free();
         public final Button navigateUp = Button.of(Elements.NAVIGATE_UP).free();
         public final Mark contacts2 = Mark.of(Elements.CONTACTS);
         public final Mark accountSyncTitle = Mark.of(Pictures.ACCOUNT_SYNC_TITLE);
