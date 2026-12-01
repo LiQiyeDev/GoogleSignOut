@@ -73,12 +73,9 @@ public final class Screens {
             return Setup
                     .named("Account")
                     .allCut()
-                    .alsoFrom(List
-                            .of(Way
-                                    .of(Screens.ACCOUNTS.accountRowIcon)
-                                    .pick(Pick.where(Shapes.GoogleAccount::email, Account::login))))
                     .back(Screens.ACCOUNT.navigateUpArrow)
-                    .notes("Remove account opens its confirm dialog; Account sync its sync switches; Google Account the web pages.")
+                    .notes(
+                            "Remove account opens its confirm dialog; Account sync its sync switches; Google Account the web pages.")
                     .reached(Reached.SURVEYED)
                     .shot("screens/ACCOUNT.png")
                     .takes(Duration.ofMillis(2100L))
