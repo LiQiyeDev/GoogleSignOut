@@ -19,6 +19,7 @@ import com.botmaker.sdk.api.screens.ShapeField;
 import com.botmaker.sdk.api.screens.Area;
 import com.googlesignout.params.com_github_botmakerdev.botmaker_sdk.Game;
 import com.botmaker.sdk.api.screens.Do;
+import com.googlesignout.params.bot.Progress;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -34,11 +35,10 @@ public final class Screens {
         public final Button addAccountPlus = Button
                 .of(Pictures.ADD_ACCOUNT_PLUS)
                 .never("adds a Google account, GoogleSignIn's work");
-        public final Readout accounts2 = Readout
-                .each(Pictures.ACCOUNT_ROW_ICON)
-                .fields(ShapeField
-                        .of(Shapes.GoogleAccount::email,
-                                Readout.text(Area.of(Pictures.ACCOUNT_ROW_ICON, 1.388, -0.425, 11.0, 1.125))));
+        public final Readout accounts2 = Readout.each(Pictures.ACCOUNT_ROW_ICON)
+                .fields(ShapeField.of(Shapes.GoogleAccount::email,
+                        Readout.text(Area.of(Pictures.ACCOUNT_ROW_ICON, 1.388, -0.425, 11.0, 1.125))))
+                .into(Progress::googleAccounts).staleAfter(Duration.ofMillis(60000L));
 
         @Override
         public Setup setup() {
