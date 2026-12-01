@@ -1,6 +1,7 @@
 package com.googlesignout.plugins.com_github_botmakerdev.botmaker_sdk;
 
 import com.botmaker.sdk.api.bot.SdkValue;
+import com.botmaker.sdk.api.plan.Plan;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -9,6 +10,8 @@ import com.botmaker.sdk.api.bot.SdkValue;
  */
 @SdkValue(SdkValue.Id.PLANS)
 public final class Plans {
+    public static final Plan SIGN_OUT = Plan.of(Plan.tier(Goals.SIGNED_OUT));
+
     private Plans() {
     }
 }
