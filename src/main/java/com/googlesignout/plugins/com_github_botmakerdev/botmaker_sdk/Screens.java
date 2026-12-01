@@ -27,7 +27,7 @@ public final class Screens {
                 .into(Switches::automaticallySyncAppData);
         public final Mark passwordsAccountsTitle = Mark.of(Pictures.PASSWORDS_ACCOUNTS_TITLE);
         public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW);
-        public final Button accountRowIcon = Button.of(Pictures.ACCOUNT_ROW_ICON).free();
+        public final Button accountRowIcon = Button.of(Pictures.ACCOUNT_ROW_ICON).free().repeated();
         public final Button addAccountPlus = Button.of(Pictures.ADD_ACCOUNT_PLUS).never("adds a Google account, GoogleSignIn's work");
 
         @Override
