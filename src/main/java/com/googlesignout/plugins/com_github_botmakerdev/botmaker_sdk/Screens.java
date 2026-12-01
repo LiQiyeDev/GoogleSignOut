@@ -117,7 +117,7 @@ public final class Screens {
         public final Mark syncNow = Mark.of(Elements.SYNC_NOW);
         public final Button syncNow2 = Button.of(Elements.SYNC_NOW).free();
         public final Mark syncNow3 = Mark.of(Pictures.SYNC_NOW);
-        public final Hotkey keyEsc = Hotkey.of(Key.ESCAPE).leaving();
+        public final Hotkey keyEsc = Hotkey.of(Key.ESCAPE);
 
         @Override
         public Setup setup() {
@@ -125,7 +125,7 @@ public final class Screens {
                     .named("More options")
                     .allCut()
                     .alsoFrom(List.of(Way.of(Screens.ACCOUNT_SYNC.moreOptionsDots)))
-                    .back(Screens.MORE_OPTIONS.syncNow2)
+                    .back(Screens.MORE_OPTIONS.keyEsc)
                     .notes("Account sync's overflow menu: Sync now only; it closes the menu and syncs.")
                     .panelOf(Screens.ACCOUNT_SYNC)
                     .reached(Reached.SURVEYED)
