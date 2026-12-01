@@ -13,7 +13,6 @@ import com.botmaker.sdk.api.screens.Condition;
  */
 @SdkValue(SdkValue.Id.GOALS)
 public final class Goals {
-    public static final Goal SIGNED_IN = Goal.of(Accounts.signedIn(Account::login));
     public static final Goal SIGNED_OUT = Goal.of(Condition.not(Accounts.signedIn(Account::login)));
 
     private Goals() {
