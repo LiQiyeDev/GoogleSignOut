@@ -5,6 +5,8 @@ import com.botmaker.sdk.api.plan.Goal;
 import com.botmaker.sdk.api.signin.Accounts;
 import com.botmaker.sdk.api.signin.Account;
 import com.botmaker.sdk.api.screens.Condition;
+import com.botmaker.sdk.api.plan.Need;
+import com.googlesignout.params.bot.Progress;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -13,7 +15,7 @@ import com.botmaker.sdk.api.screens.Condition;
  */
 @SdkValue(SdkValue.Id.GOALS)
 public final class Goals {
-    public static final Goal SIGNED_OUT = Goal.of(Condition.not(Accounts.signedIn(Account::login)));
+    public static final Goal SIGNED_OUT = Goal.of(Condition.not(Need.when(Progress::googleAccounts).has(Shapes.GoogleAccount::email, Account::login)));
 
     private Goals() {
     }
