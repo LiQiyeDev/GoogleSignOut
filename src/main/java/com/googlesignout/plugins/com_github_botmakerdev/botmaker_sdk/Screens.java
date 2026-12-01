@@ -32,10 +32,6 @@ public final class Screens {
         public final Button addAccountPlus = Button
                 .of(Pictures.ADD_ACCOUNT_PLUS)
                 .never("adds a Google account, GoogleSignIn's work");
-        public final Readout accounts = Readout.each(Pictures.ACCOUNT_ROW_ICON)
-                .fields(ShapeField.of(Shapes.GoogleAccount::email,
-                        Readout.text(Area.of(Pictures.ACCOUNT_ROW_ICON, 1.45, -0.337, 10.75, 0.813))));
-
         @Override
         public Setup setup() {
             return Setup
