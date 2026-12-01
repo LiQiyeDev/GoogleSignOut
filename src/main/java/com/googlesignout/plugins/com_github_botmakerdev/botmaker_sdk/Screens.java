@@ -25,7 +25,7 @@ import com.botmaker.sdk.api.input.Key;
 public final class Screens {
     public static final class Accounts extends Screen {
         public final Mark passwordsAccountsTitle = Mark.of(Pictures.PASSWORDS_ACCOUNTS_TITLE);
-        public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW);
+        public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW).free();
         public final Button accountRowIcon = Button.of(Pictures.ACCOUNT_ROW_ICON).free().repeated();
         public final Button addAccountPlus = Button
                 .of(Pictures.ADD_ACCOUNT_PLUS)
@@ -48,7 +48,7 @@ public final class Screens {
 
     public static final class Account extends Screen {
         public final Mark googleTitle = Mark.of(Pictures.GOOGLE_TITLE);
-        public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW);
+        public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW).free();
         public final Button removeAccountButton = Button.of(Pictures.REMOVE_ACCOUNT_BUTTON).free();
         public final Button accountSyncRow = Button.of(Pictures.ACCOUNT_SYNC_ROW).free();
         public final Button googleAccountRow = Button.of(Pictures.GOOGLE_ACCOUNT_ROW);
@@ -135,7 +135,7 @@ public final class Screens {
 
     public static final class RemoveAccount extends Screen {
         public final Mark removeAccountTitle = Mark.of(Pictures.REMOVE_ACCOUNT_TITLE);
-        public final Button removeCancel = Button.of(Pictures.REMOVE_CANCEL);
+        public final Button removeCancel = Button.of(Pictures.REMOVE_CANCEL).free();
         public final Button removeConfirm = Button.of(Pictures.REMOVE_CONFIRM)
                 .never("removes the Google account from the device; only the bot's own goal presses it");
 
