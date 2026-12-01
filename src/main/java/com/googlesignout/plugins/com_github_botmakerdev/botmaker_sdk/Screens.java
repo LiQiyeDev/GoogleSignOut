@@ -25,9 +25,6 @@ import com.botmaker.sdk.api.input.Key;
 public final class Screens {
     public static final class Accounts extends Screen {
         public final Mark accountsForOwner = Mark.of(Elements.ACCOUNTS_FOR_OWNER);
-        public final Button automaticallySyncAppData = Button
-                .of(Elements.SWITCH_WIDGET)
-                .never("a switch that changes a setting");
         public final Readout automaticallySyncAppDataOn = Readout
                 .checked(Elements.SWITCH_WIDGET)
                 .into(Switches::automaticallySyncAppData);
