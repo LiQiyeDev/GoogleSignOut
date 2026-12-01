@@ -11,4 +11,7 @@ import com.botmaker.sdk.api.bot.SdkValue;
 public final class Shapes {
     private Shapes() {
     }
+
+    public record GoogleAccount(String email) {
+    }
 }

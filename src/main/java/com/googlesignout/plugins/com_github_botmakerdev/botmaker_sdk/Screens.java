@@ -15,6 +15,8 @@ import com.botmaker.sdk.api.screens.Pick;
 import com.botmaker.sdk.api.screens.Order;
 import com.botmaker.sdk.api.screens.Hotkey;
 import com.botmaker.sdk.api.input.Key;
+import com.botmaker.sdk.api.screens.ShapeField;
+import com.botmaker.sdk.api.screens.Area;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -30,6 +32,9 @@ public final class Screens {
         public final Button addAccountPlus = Button
                 .of(Pictures.ADD_ACCOUNT_PLUS)
                 .never("adds a Google account, GoogleSignIn's work");
+        public final Readout accounts = Readout.each(Pictures.ACCOUNT_ROW_ICON)
+                .fields(ShapeField.of(Shapes.GoogleAccount::email,
+                        Readout.text(Area.of(Pictures.ACCOUNT_ROW_ICON, 1.45, -0.337, 10.75, 0.813))));
 
         @Override
         public Setup setup() {
