@@ -17,6 +17,7 @@ import com.botmaker.sdk.api.screens.Hotkey;
 import com.botmaker.sdk.api.input.Key;
 import com.botmaker.sdk.api.screens.ShapeField;
 import com.botmaker.sdk.api.screens.Area;
+import com.googlesignout.params.com_github_botmakerdev.botmaker_sdk.Game;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -32,9 +33,12 @@ public final class Screens {
         public final Button addAccountPlus = Button
                 .of(Pictures.ADD_ACCOUNT_PLUS)
                 .never("adds a Google account, GoogleSignIn's work");
-        public final Readout accounts2 = Readout.each(Pictures.ACCOUNT_ROW_ICON)
-                .fields(ShapeField.of(Shapes.GoogleAccount::email,
-                        Readout.text(Area.of(Pictures.ACCOUNT_ROW_ICON, 1.388, -0.425, 11.0, 1.125))));
+        public final Readout accounts2 = Readout
+                .each(Pictures.ACCOUNT_ROW_ICON)
+                .fields(ShapeField
+                        .of(Shapes.GoogleAccount::email,
+                                Readout.text(Area.of(Pictures.ACCOUNT_ROW_ICON, 1.388, -0.425, 11.0, 1.125))));
+
         @Override
         public Setup setup() {
             return Setup
@@ -55,7 +59,8 @@ public final class Screens {
         public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW).free();
         public final Button removeAccountButton = Button.of(Pictures.REMOVE_ACCOUNT_BUTTON).free();
         public final Button accountSyncRow = Button.of(Pictures.ACCOUNT_SYNC_ROW).free();
-        public final Button googleAccountRow = Button.of(Pictures.GOOGLE_ACCOUNT_ROW)
+        public final Button googleAccountRow = Button
+                .of(Pictures.GOOGLE_ACCOUNT_ROW)
                 .never("opens the account's web pages, whose close leads to a sign-in page Back cannot leave");
 
         @Override
@@ -63,7 +68,10 @@ public final class Screens {
             return Setup
                     .named("Account")
                     .allCut()
-                    .alsoFrom(List.of(Way.of(Screens.ACCOUNTS.accountRowIcon).pick(Pick.nth(1, Order.NORTH))))
+                    .alsoFrom(List
+                            .of(Way
+                                    .of(Screens.ACCOUNTS.accountRowIcon)
+                                    .pick(Pick.where(Shapes.GoogleAccount::email, Game::account))))
                     .back(Screens.ACCOUNT.navigateUpArrow)
                     .notes("Remove account opens its confirm dialog; Account sync its sync switches; Google Account the web pages.")
                     .reached(Reached.SURVEYED)
