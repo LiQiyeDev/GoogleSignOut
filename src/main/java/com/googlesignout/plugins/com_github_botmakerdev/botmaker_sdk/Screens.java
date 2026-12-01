@@ -150,7 +150,6 @@ public final class Screens {
 
     public static final class RemoveAccount extends Screen {
         public final Mark removeAccountTitle = Mark.of(Pictures.REMOVE_ACCOUNT_TITLE);
-        public final Button cancel = Button.of(Elements.BUTTON2).free();
         public final Button removeCancel = Button.of(Pictures.REMOVE_CANCEL);
         public final Button removeConfirm = Button.of(Pictures.REMOVE_CONFIRM)
                 .never("removes the Google account from the device; only the bot's own goal presses it");
