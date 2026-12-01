@@ -7,6 +7,7 @@ import com.botmaker.sdk.api.bot.SdkValue;
 import com.botmaker.sdk.api.geometry.Size;
 import com.botmaker.sdk.api.screens.Shades;
 import java.util.List;
+import com.botmaker.sdk.api.bot.Rotation;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -48,6 +49,36 @@ public final class Sdk {
     @SdkValue(SdkValue.Id.DENSITY)
     public static Integer density() {
         return 420;
+    }
+
+    @SdkValue(SdkValue.Id.LOCALE)
+    public static String locale() {
+        return "en-US";
+    }
+
+    @SdkValue(SdkValue.Id.FONT_SCALE)
+    public static Double fontScale() {
+        return 1.0;
+    }
+
+    @SdkValue(SdkValue.Id.DARK_THEME)
+    public static Boolean darkTheme() {
+        return true;
+    }
+
+    @SdkValue(SdkValue.Id.ROTATION)
+    public static Rotation rotation() {
+        return Rotation.PORTRAIT;
+    }
+
+    @SdkValue(SdkValue.Id.ANIMATIONS)
+    public static Double animations() {
+        return 1.0;
+    }
+
+    @SdkValue(SdkValue.Id.CLOCK_24H)
+    public static Boolean clock24h() {
+        return false;
     }
 
     private Sdk() {
