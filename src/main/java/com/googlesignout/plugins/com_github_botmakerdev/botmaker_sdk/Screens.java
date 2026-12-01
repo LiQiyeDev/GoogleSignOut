@@ -135,12 +135,11 @@ public final class Screens {
             return Setup
                     .named("Google Account")
                     .allCut()
-                    .alsoFrom(List.of(Way.of(Screens.ACCOUNT.googleAccountRow)))
                     .notes("Never entered by a run.")
                     .reached(Reached.SURVEYED)
                     .shot("screens/GOOGLE_ACCOUNT.png")
                     .takes(Duration.ofMillis(7400L))
-                    .from(Screens.ACCOUNT.googleAccount);
+                    .from(Screens.ACCOUNT.googleAccountRow);
         }
     }
 
