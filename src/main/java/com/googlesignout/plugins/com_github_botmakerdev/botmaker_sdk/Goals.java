@@ -1,6 +1,9 @@
 package com.googlesignout.plugins.com_github_botmakerdev.botmaker_sdk;
 
 import com.botmaker.sdk.api.bot.SdkValue;
+import com.botmaker.sdk.api.plan.Goal;
+import com.botmaker.sdk.api.signin.Accounts;
+import com.botmaker.sdk.api.signin.Account;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -9,6 +12,8 @@ import com.botmaker.sdk.api.bot.SdkValue;
  */
 @SdkValue(SdkValue.Id.GOALS)
 public final class Goals {
+    public static final Goal SIGNED_IN = Goal.of(Accounts.signedIn(Account::login));
+
     private Goals() {
     }
 }
