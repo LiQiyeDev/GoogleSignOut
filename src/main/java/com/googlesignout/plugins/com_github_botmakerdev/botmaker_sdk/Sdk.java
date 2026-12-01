@@ -45,11 +45,6 @@ public final class Sdk {
         return List.of();
     }
 
-    @SdkValue(SdkValue.Id.DENSITY)
-    public static Integer density() {
-        return 0;
-    }
-
     private Sdk() {
     }
 }
