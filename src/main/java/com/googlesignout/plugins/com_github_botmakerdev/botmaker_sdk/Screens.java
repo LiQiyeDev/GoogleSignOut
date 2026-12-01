@@ -20,7 +20,7 @@ import com.botmaker.sdk.api.screens.Area;
 import com.googlesignout.params.com_github_botmakerdev.botmaker_sdk.Game;
 import com.botmaker.sdk.api.screens.Do;
 import com.googlesignout.params.bot.Progress;
-import com.botmaker.sdk.api.signin.Account;
+import com.botmaker.sdk.api.screens.Retry;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -157,7 +157,7 @@ public final class Screens {
         public final Mark removeAccountTitle = Mark.of(Pictures.REMOVE_ACCOUNT_TITLE);
         public final Button removeCancel = Button.of(Pictures.REMOVE_CANCEL).free();
         public final Button removeConfirm = Button.of(Pictures.REMOVE_CONFIRM);
-        public final Do removeIt = Do.press(removeConfirm).serves(Goals.SIGNED_OUT);
+        public final Do removeIt = Do.press(removeConfirm).serves(Goals.SIGNED_OUT).onFail(Retry.again(2));
 
         @Override
         public Setup setup() {
