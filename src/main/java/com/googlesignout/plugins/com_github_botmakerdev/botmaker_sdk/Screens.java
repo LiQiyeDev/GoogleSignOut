@@ -55,9 +55,6 @@ public final class Screens {
 
     public static final class Account extends Screen {
         public final Mark infoSecurityPersonalization = Mark.of(Elements.INFO_SECURITY_PERSONALIZATION);
-        public final Button googleAccount = Button
-                .of(Elements.GOOGLE_ACCOUNT)
-                .never("opens the account's web pages, whose close leads to a sign-in page Back cannot leave");
         public final Mark googleTitle = Mark.of(Pictures.GOOGLE_TITLE);
         public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW);
         public final Button removeAccountButton = Button.of(Pictures.REMOVE_ACCOUNT_BUTTON).free();
