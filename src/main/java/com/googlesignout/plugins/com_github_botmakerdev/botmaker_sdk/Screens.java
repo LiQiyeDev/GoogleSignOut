@@ -153,18 +153,21 @@ public final class Screens {
                 .never("removes the Google account from the device; only the bot's own goal presses it");
         public final Mark removeAccountTitle = Mark.of(Pictures.REMOVE_ACCOUNT_TITLE);
         public final Button cancel = Button.of(Elements.BUTTON2).free();
+        public final Button removeCancel = Button.of(Pictures.REMOVE_CANCEL);
+        public final Button removeConfirm = Button.of(Pictures.REMOVE_CONFIRM)
+                .never("removes the Google account from the device; only the bot's own goal presses it");
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Remove account?")
-                    .back(Screens.REMOVE_ACCOUNT.cancel)
-                    .panelOf(Screens.ACCOUNT)
-                    .notes("Confirm or cancel the removal.")
-                    .reached(Reached.SURVEYED)
-                    .takes(Duration.ofMillis(6600L))
-                    .shot("screens/REMOVE_ACCOUNT.png")
                     .allCut()
+                    .back(Screens.REMOVE_ACCOUNT.removeCancel)
+                    .notes("Confirm or cancel the removal.")
+                    .panelOf(Screens.ACCOUNT)
+                    .reached(Reached.SURVEYED)
+                    .shot("screens/REMOVE_ACCOUNT.png")
+                    .takes(Duration.ofMillis(6600L))
                     .from(Screens.ACCOUNT.removeAccount);
         }
     }

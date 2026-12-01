@@ -34,6 +34,10 @@ public final class Pictures {
             .at(new Rect(60, 1050, 480, 110));
     public static final ImageTemplate GOOGLE_ACCOUNT_ROW = new ImageTemplate("images/google_account_row.png")
             .at(new Rect(60, 840, 520, 110));
+    public static final ImageTemplate REMOVE_CANCEL = new ImageTemplate("images/remove_cancel.png")
+            .at(new Rect(480, 1015, 145, 60));
+    public static final ImageTemplate REMOVE_CONFIRM = new ImageTemplate("images/remove_confirm.png")
+            .at(new Rect(660, 1015, 300, 60));
 
     private Pictures() {
     }
