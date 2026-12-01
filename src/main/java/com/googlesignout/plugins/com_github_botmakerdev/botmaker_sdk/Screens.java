@@ -162,6 +162,7 @@ public final class Screens {
             return Setup
                     .named("Remove account?")
                     .allCut()
+                    .alsoFrom(List.of(Way.of(Screens.ACCOUNT.removeAccountButton)))
                     .back(Screens.REMOVE_ACCOUNT.removeCancel)
                     .notes("Confirm or cancel the removal.")
                     .panelOf(Screens.ACCOUNT)
