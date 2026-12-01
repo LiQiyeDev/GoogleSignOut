@@ -73,7 +73,12 @@ public final class Screens {
             return Setup
                     .named("Account")
                     .allCut()
-                    .alsoFrom(List.of(Way.of(Screens.ACCOUNTS.accountRowIcon)))
+                    .alsoFrom(List
+                            .of(Way
+                                    .of(Screens.ACCOUNTS.accountRowIcon)
+                                    .pick(Pick
+                                            .where(Shapes.GoogleAccount::email,
+                                                    com.botmaker.sdk.api.signin.Account::login))))
                     .back(Screens.ACCOUNT.navigateUpArrow)
                     .notes("Remove account opens its confirm dialog; Account sync its sync switches; Google Account the web pages.")
                     .reached(Reached.SURVEYED)
