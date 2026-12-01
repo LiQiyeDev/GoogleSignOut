@@ -119,13 +119,14 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("More options")
-                    .back(Screens.MORE_OPTIONS.syncNow2)
-                    .panelOf(Screens.ACCOUNT_SYNC)
-                    .notes("Account sync's overflow menu: Sync now only; it closes the menu and syncs.")
-                    .reached(Reached.SURVEYED)
-                    .takes(Duration.ofMillis(19500L))
-                    .shot("screens/MORE_OPTIONS.png")
                     .allCut()
+                    .alsoFrom(List.of(Way.of(Screens.ACCOUNT_SYNC.moreOptionsDots)))
+                    .back(Screens.MORE_OPTIONS.syncNow2)
+                    .notes("Account sync's overflow menu: Sync now only; it closes the menu and syncs.")
+                    .panelOf(Screens.ACCOUNT_SYNC)
+                    .reached(Reached.SURVEYED)
+                    .shot("screens/MORE_OPTIONS.png")
+                    .takes(Duration.ofMillis(19500L))
                     .from(Screens.ACCOUNT_SYNC.moreOptions);
         }
     }
