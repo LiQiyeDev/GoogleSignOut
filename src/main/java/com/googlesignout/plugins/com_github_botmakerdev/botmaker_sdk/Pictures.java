@@ -44,6 +44,8 @@ public final class Pictures {
             .at(new Rect(995, 40, 60, 75));
     public static final ImageTemplate CONTACTS_SWITCH = new ImageTemplate("images/contacts_switch.png")
             .at(new Rect(885, 910, 160, 80));
+    public static final ImageTemplate SYNC_NOW = new ImageTemplate("images/sync_now.png")
+            .at(new Rect(592, 50, 192, 54));
 
     private Pictures() {
     }
