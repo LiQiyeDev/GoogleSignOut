@@ -32,7 +32,7 @@ public final class Sdk {
     @SdkValue(SdkValue.Id.LAUNCH_TARGETS)
     public static List<Launcher> launchTargets() {
         return List
-                .of(Launcher.of("emu-app:com.android.settings"), Launcher.of("emu-app:com.android.settings#accounts"));
+                .of(Launcher.of("emu-app:com.android.settings#accounts"), Launcher.of("emu-app:com.android.settings"));
     }
 
     @SdkValue(SdkValue.Id.VM)
