@@ -20,6 +20,7 @@ import com.botmaker.sdk.api.screens.Area;
 import com.googlesignout.params.com_github_botmakerdev.botmaker_sdk.Game;
 import com.botmaker.sdk.api.screens.Do;
 import com.googlesignout.params.bot.Progress;
+import com.botmaker.sdk.api.signin.Account;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -35,10 +36,13 @@ public final class Screens {
         public final Button addAccountPlus = Button
                 .of(Pictures.ADD_ACCOUNT_PLUS)
                 .never("adds a Google account, GoogleSignIn's work");
-        public final Readout accounts2 = Readout.each(Pictures.ACCOUNT_ROW_ICON)
-                .fields(ShapeField.of(Shapes.GoogleAccount::email,
-                        Readout.text(Area.of(Pictures.ACCOUNT_ROW_ICON, 1.388, -0.425, 11.0, 1.125))))
-                .into(Progress::googleAccounts).staleAfter(Duration.ofMillis(60000L));
+        public final Readout accounts2 = Readout
+                .each(Pictures.ACCOUNT_ROW_ICON)
+                .fields(ShapeField
+                        .of(Shapes.GoogleAccount::email,
+                                Readout.text(Area.of(Pictures.ACCOUNT_ROW_ICON, 1.388, -0.425, 11.0, 1.125))))
+                .into(Progress::googleAccounts)
+                .staleAfter(Duration.ofMillis(60000L));
 
         @Override
         public Setup setup() {
@@ -72,7 +76,7 @@ public final class Screens {
                     .alsoFrom(List
                             .of(Way
                                     .of(Screens.ACCOUNTS.accountRowIcon)
-                                    .pick(Pick.where(Shapes.GoogleAccount::email, Game::account))))
+                                    .pick(Pick.where(Shapes.GoogleAccount::email, Account::login))))
                     .back(Screens.ACCOUNT.navigateUpArrow)
                     .notes("Remove account opens its confirm dialog; Account sync its sync switches; Google Account the web pages.")
                     .reached(Reached.SURVEYED)
