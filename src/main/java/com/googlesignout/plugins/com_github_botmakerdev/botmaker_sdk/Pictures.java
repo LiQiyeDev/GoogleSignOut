@@ -38,6 +38,12 @@ public final class Pictures {
             .at(new Rect(480, 1015, 145, 60));
     public static final ImageTemplate REMOVE_CONFIRM = new ImageTemplate("images/remove_confirm.png")
             .at(new Rect(660, 1015, 300, 60));
+    public static final ImageTemplate ACCOUNT_SYNC_TITLE = new ImageTemplate("images/account_sync_title.png")
+            .at(new Rect(60, 310, 570, 95));
+    public static final ImageTemplate MORE_OPTIONS_DOTS = new ImageTemplate("images/more_options_dots.png")
+            .at(new Rect(995, 40, 60, 75));
+    public static final ImageTemplate CONTACTS_SWITCH = new ImageTemplate("images/contacts_switch.png")
+            .at(new Rect(885, 910, 160, 80));
 
     private Pictures() {
     }

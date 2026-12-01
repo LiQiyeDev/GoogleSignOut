@@ -89,6 +89,10 @@ public final class Screens {
         public final Button moreOptions = Button.of(Elements.MORE_OPTIONS).free();
         public final Button navigateUp = Button.of(Elements.NAVIGATE_UP).free();
         public final Mark contacts2 = Mark.of(Elements.CONTACTS);
+        public final Mark accountSyncTitle = Mark.of(Pictures.ACCOUNT_SYNC_TITLE);
+        public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW).free();
+        public final Button moreOptionsDots = Button.of(Pictures.MORE_OPTIONS_DOTS).free();
+        public final Button contactsSwitch = Button.of(Pictures.CONTACTS_SWITCH).never("a switch that changes what the account syncs");
 
         @Override
         public Setup setup() {
@@ -96,7 +100,7 @@ public final class Screens {
                     .named("Account sync")
                     .allCut()
                     .alsoFrom(List.of(Way.of(Screens.ACCOUNT.accountSyncRow)))
-                    .back(Screens.ACCOUNT_SYNC.navigateUp)
+                    .back(Screens.ACCOUNT_SYNC.navigateUpArrow)
                     .notes("Sync switches and the overflow menu only.")
                     .reached(Reached.SURVEYED)
                     .shot("screens/ACCOUNT_SYNC.png")
