@@ -63,8 +63,7 @@ public final class Screens {
         public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW);
         public final Button removeAccountButton = Button.of(Pictures.REMOVE_ACCOUNT_BUTTON).free();
         public final Button accountSyncRow = Button.of(Pictures.ACCOUNT_SYNC_ROW).free();
-        public final Button googleAccountRow = Button.of(Pictures.GOOGLE_ACCOUNT_ROW)
-                .never("opens the account's web pages, whose close leads to a sign-in page Back cannot leave");
+        public final Button googleAccountRow = Button.of(Pictures.GOOGLE_ACCOUNT_ROW);
 
         @Override
         public Setup setup() {
@@ -135,11 +134,12 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Google Account")
+                    .allCut()
+                    .alsoFrom(List.of(Way.of(Screens.ACCOUNT.googleAccountRow)))
                     .notes("Never entered by a run.")
                     .reached(Reached.SURVEYED)
-                    .takes(Duration.ofMillis(7400L))
                     .shot("screens/GOOGLE_ACCOUNT.png")
-                    .allCut()
+                    .takes(Duration.ofMillis(7400L))
                     .from(Screens.ACCOUNT.googleAccount);
         }
     }
