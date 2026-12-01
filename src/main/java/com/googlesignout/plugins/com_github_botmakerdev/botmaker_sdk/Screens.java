@@ -51,7 +51,8 @@ public final class Screens {
         public final Button navigateUpArrow = Button.of(Pictures.NAVIGATE_UP_ARROW).free();
         public final Button removeAccountButton = Button.of(Pictures.REMOVE_ACCOUNT_BUTTON).free();
         public final Button accountSyncRow = Button.of(Pictures.ACCOUNT_SYNC_ROW).free();
-        public final Button googleAccountRow = Button.of(Pictures.GOOGLE_ACCOUNT_ROW);
+        public final Button googleAccountRow = Button.of(Pictures.GOOGLE_ACCOUNT_ROW)
+                .never("opens the account's web pages, whose close leads to a sign-in page Back cannot leave");
 
         @Override
         public Setup setup() {
@@ -94,7 +95,7 @@ public final class Screens {
 
     public static final class MoreOptions extends Screen {
         public final Mark syncNow3 = Mark.of(Pictures.SYNC_NOW);
-        public final Hotkey keyEsc = Hotkey.of(Key.ESCAPE);
+        public final Hotkey keyEsc = Hotkey.of(Key.ESCAPE).free();
 
         @Override
         public Setup setup() {
