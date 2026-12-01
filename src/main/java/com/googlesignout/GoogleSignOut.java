@@ -1,5 +1,11 @@
 package com.googlesignout;
 
+import com.botmaker.sdk.api.bot.Bot;
+import com.googlesignout.plugins.com_github_botmakerdev.botmaker_sdk.Sdk;
+import com.googlesignout.params.com_github_botmakerdev.botmaker_sdk.Running;
+import com.googlesignout.params.com_github_botmakerdev.botmaker_sdk.Game;
+import com.googlesignout.params.com_github_botmakerdev.botmaker_sdk.Settings;
+
 /**
  * Your project.
  *
@@ -13,6 +19,6 @@ package com.googlesignout;
 public class GoogleSignOut {
 
     public static void main(String[] args) {
-        System.out.println("Hello from GoogleSignOut!");
+        Bot.run(Sdk.class, Running.class, Game.class, Settings.class);
     }
 }
