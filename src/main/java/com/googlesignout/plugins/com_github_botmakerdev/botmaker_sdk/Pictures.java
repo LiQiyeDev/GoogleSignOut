@@ -17,8 +17,7 @@ public final class Pictures {
             .at(new Rect(55, 17, 170, 36));
     public static final ImageTemplate GOOGLE_ACCOUNT_CLOSE = new ImageTemplate("images/google_account_close.png")
             .at(new Rect(12, 17, 32, 36));
-    public static final ImageTemplate REMOVE_ACCOUNT_TITLE = new ImageTemplate("images/remove_account_title.png")
-            .at(new Rect(450, 848, 250, 44));
+    public static final ImageTemplate REMOVE_ACCOUNT_TITLE = new ImageTemplate("images/remove_account_title.png").at(new Rect(130, 735, 430, 60));
     public static final ImageTemplate PASSWORDS_ACCOUNTS_TITLE = new ImageTemplate(
             "images/passwords_accounts_title.png").at(new Rect(60, 290, 560, 230));
     public static final ImageTemplate NAVIGATE_UP_ARROW = new ImageTemplate("images/navigate_up_arrow.png")
