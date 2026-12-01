@@ -18,6 +18,7 @@ import com.botmaker.sdk.api.input.Key;
 import com.botmaker.sdk.api.screens.ShapeField;
 import com.botmaker.sdk.api.screens.Area;
 import com.googlesignout.params.com_github_botmakerdev.botmaker_sdk.Game;
+import com.botmaker.sdk.api.screens.Do;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -151,6 +152,7 @@ public final class Screens {
         public final Button removeCancel = Button.of(Pictures.REMOVE_CANCEL).free();
         public final Button removeConfirm = Button.of(Pictures.REMOVE_CONFIRM)
                 .never("removes the Google account from the device; only the bot's own goal presses it");
+        public final Do removeIt = Do.press(removeConfirm).serves(Goals.SIGNED_OUT);
 
         @Override
         public Setup setup() {
