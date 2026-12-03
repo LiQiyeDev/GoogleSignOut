@@ -80,7 +80,8 @@ public final class Screens {
                     .shot("screens/ACCOUNT.png")
                     .takes(Duration.ofMillis(2100L))
                     .from(Screens.ACCOUNTS.accountRowIcon)
-                    .fromPick(Pick.where(Shapes.GoogleAccount::email, com.botmaker.sdk.api.signin.Account::login));
+                    .fromPick(
+                            Pick.where(Shapes.GoogleAccount::email, com.googlesignout.params.bot.GoogleAccount::login));
         }
     }
 

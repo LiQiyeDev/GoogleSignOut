@@ -8,4 +8,9 @@ import com.botmaker.bot.params.Param;
  */
 @Param
 public class GoogleAccount {
+
+    @Param.Shown(changes = Param.Changes.DURING_RUN)
+    public String login() {
+        return "";
+    }
 }
