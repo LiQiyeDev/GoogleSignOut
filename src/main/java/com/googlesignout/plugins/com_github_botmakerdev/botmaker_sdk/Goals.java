@@ -3,7 +3,6 @@ package com.googlesignout.plugins.com_github_botmakerdev.botmaker_sdk;
 import com.botmaker.sdk.api.bot.SdkValue;
 import com.botmaker.sdk.api.plan.Goal;
 import com.botmaker.sdk.api.signin.Accounts;
-import com.botmaker.sdk.api.signin.Account;
 import com.botmaker.sdk.api.screens.Condition;
 import com.botmaker.sdk.api.plan.Need;
 import com.googlesignout.params.bot.Progress;
