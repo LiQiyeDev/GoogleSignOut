@@ -15,7 +15,7 @@ import com.googlesignout.params.bot.Progress;
  */
 @SdkValue(SdkValue.Id.GOALS)
 public final class Goals {
-    public static final Goal SIGNED_OUT = Goal.of(Condition.not(Need.when(Progress::googleAccounts).has(Shapes.GoogleAccount::email, GoogleAccount::login)));
+    public static final Goal SIGNED_OUT = Goal.of(Condition.not(Need.when(Progress::googleAccounts).has(Shapes.GoogleAccount::email, Account::login)));
 
     private Goals() {
     }
