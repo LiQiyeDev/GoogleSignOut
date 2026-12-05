@@ -14,6 +14,7 @@ import com.botmaker.sdk.api.params.Facts;
 public class Progress {
 
     @Param.Shown(changes = Param.Changes.DURING_RUN)
+    @GoogleSignOutParam(GoogleSignOutParam.Id.GOOGLE_ACCOUNTS)
     public List<Shapes.GoogleAccount> googleAccounts() {
         return List.of();
     }

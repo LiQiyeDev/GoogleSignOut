@@ -12,11 +12,13 @@ import com.botmaker.sdk.api.params.Facts;
 public class Switches {
 
     @Param.Shown(changes = Param.Changes.DURING_RUN)
+    @GoogleSignOutParam(GoogleSignOutParam.Id.AUTOMATICALLY_SYNC_APP_DATA)
     public boolean automaticallySyncAppData() {
         return false;
     }
 
     @Param.Shown(changes = Param.Changes.DURING_RUN)
+    @GoogleSignOutParam(GoogleSignOutParam.Id.CONTACTS)
     public boolean contacts() {
         return false;
     }
