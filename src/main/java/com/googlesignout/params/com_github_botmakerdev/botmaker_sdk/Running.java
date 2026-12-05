@@ -3,6 +3,7 @@ package com.googlesignout.params.com_github_botmakerdev.botmaker_sdk;
 import com.botmaker.bot.params.Param;
 import com.botmaker.sdk.api.bot.SdkValue;
 import com.botmaker.sdk.api.plan.Plan;
+import com.googlesignout.plugins.com_github_botmakerdev.botmaker_sdk.Plans;
 
 /**
  * Parameters of com.github.BotMakerDev:botmaker-sdk for this bot, each one method, whole: its name, its type and,
@@ -14,7 +15,7 @@ public class Running {
     @SdkValue(SdkValue.Id.PLAN)
     @Param.Shown(description = "What the bot runs: one of its plans")
     public Plan plan() {
-        return Plan.NONE;
+        return Plans.SIGN_OUT;
     }
 
     @SdkValue(SdkValue.Id.DO_SETUP)
