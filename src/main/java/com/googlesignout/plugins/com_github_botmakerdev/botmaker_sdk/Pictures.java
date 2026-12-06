@@ -32,8 +32,7 @@ public final class Pictures {
             .at(new Rect(660, 1015, 300, 60));
     public static final ImageTemplate ACCOUNT_SYNC_TITLE = new ImageTemplate("images/account_sync_title.png").at(new Rect(60, 364, 570, 95));
     public static final ImageTemplate MORE_OPTIONS_DOTS = new ImageTemplate("images/more_options_dots.png").at(new Rect(1000, 106, 44, 60));
-    public static final ImageTemplate CONTACTS_SWITCH = new ImageTemplate("images/contacts_switch.png")
-            .at(new Rect(885, 910, 160, 80));
+    public static final ImageTemplate CONTACTS_SWITCH = new ImageTemplate("images/contacts_switch.png").at(new Rect(886, 1180, 156, 80));
     public static final ImageTemplate SYNC_NOW = new ImageTemplate("images/sync_now.png")
             .at(new Rect(592, 50, 192, 54));
 
