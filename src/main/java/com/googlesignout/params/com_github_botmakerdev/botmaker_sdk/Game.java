@@ -36,7 +36,7 @@ public class Game {
     @SdkValue(SdkValue.Id.PLACE)
     @Param.Shown(description = "Where this run plays")
     public Place place() {
-        return Place.android("");
+        return Place.android("BotMaker_android-34_v1");
     }
 
     @SdkValue(SdkValue.Id.ACCOUNT)
