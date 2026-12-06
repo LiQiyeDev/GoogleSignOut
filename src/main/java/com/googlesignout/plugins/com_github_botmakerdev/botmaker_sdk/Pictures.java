@@ -27,8 +27,7 @@ public final class Pictures {
     public static final ImageTemplate ACCOUNT_SYNC_ROW = new ImageTemplate("images/account_sync_row.png").at(new Rect(56, 1106, 480, 110));
     public static final ImageTemplate GOOGLE_ACCOUNT_ROW = new ImageTemplate("images/google_account_row.png").at(new Rect(56, 900, 520, 110));
     public static final ImageTemplate REMOVE_CANCEL = new ImageTemplate("images/remove_cancel.png").at(new Rect(490, 1048, 130, 60));
-    public static final ImageTemplate REMOVE_CONFIRM = new ImageTemplate("images/remove_confirm.png")
-            .at(new Rect(660, 1015, 300, 60));
+    public static final ImageTemplate REMOVE_CONFIRM = new ImageTemplate("images/remove_confirm.png").at(new Rect(664, 1048, 296, 60));
     public static final ImageTemplate ACCOUNT_SYNC_TITLE = new ImageTemplate("images/account_sync_title.png").at(new Rect(60, 364, 570, 95));
     public static final ImageTemplate MORE_OPTIONS_DOTS = new ImageTemplate("images/more_options_dots.png").at(new Rect(1000, 106, 44, 60));
     public static final ImageTemplate CONTACTS_SWITCH = new ImageTemplate("images/contacts_switch.png").at(new Rect(886, 1180, 156, 80));
