@@ -97,7 +97,7 @@ public final class Sdk {
 
     @SdkValue(SdkValue.Id.MAPPED_ON)
     public static List<GameVersion> mappedOn() {
-        return List.of();
+        return List.of(GameVersion.of("com.android.settings", 34L, "14"));
     }
 
     @SdkValue(SdkValue.Id.GAME_UPDATES)
