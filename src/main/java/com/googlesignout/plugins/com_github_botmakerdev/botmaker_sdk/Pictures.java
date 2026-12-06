@@ -22,8 +22,7 @@ public final class Pictures {
     public static final ImageTemplate NAVIGATE_UP_ARROW = new ImageTemplate("images/navigate_up_arrow.png").at(new Rect(48, 108, 54, 54));
     public static final ImageTemplate ACCOUNT_ROW_ICON = new ImageTemplate("images/account_row_icon.png").at(new Rect(66, 1134, 78, 78));
     public static final ImageTemplate ADD_ACCOUNT_PLUS = new ImageTemplate("images/add_account_plus.png").at(new Rect(70, 1330, 50, 50));
-    public static final ImageTemplate GOOGLE_TITLE = new ImageTemplate("images/google_title.png")
-            .at(new Rect(60, 310, 310, 100));
+    public static final ImageTemplate GOOGLE_TITLE = new ImageTemplate("images/google_title.png").at(new Rect(60, 364, 310, 100));
     public static final ImageTemplate REMOVE_ACCOUNT_BUTTON = new ImageTemplate("images/remove_account_button.png")
             .at(new Rect(350, 1272, 380, 100));
     public static final ImageTemplate ACCOUNT_SYNC_ROW = new ImageTemplate("images/account_sync_row.png")
