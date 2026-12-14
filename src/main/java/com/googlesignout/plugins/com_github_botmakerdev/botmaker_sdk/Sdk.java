@@ -69,6 +69,11 @@ public final class Sdk {
         return GameUpdates.FOLLOWS_LATEST;
     }
 
+    @SdkValue(SdkValue.Id.KEEPS_STATE)
+    public static Boolean keepsState() {
+        return false;
+    }
+
     private Sdk() {
     }
 }
